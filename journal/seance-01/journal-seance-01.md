@@ -5,10 +5,10 @@
 | **Numéro ETU** | ETU002635 |
 | **Nom et prénom** | RAZAKARIMALALA FIfaliana valea  |
 | **Date** | 22/12/2026 |
-| **Durée réelle** |  |
+| **Durée réelle** | 1h45  |
 | **Dépôt public** | https://github.com/fifaliana-valea/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** |  |
+| **Dernier commit** | 4932578 |
 
 ---
 
