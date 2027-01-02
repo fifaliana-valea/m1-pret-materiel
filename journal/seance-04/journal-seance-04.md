@@ -194,12 +194,20 @@ $pretsEnRetard = $pret->enRetard();
 
 ## 9\. Bilan
 
-- **Une notion maintenant claire** :  
-- **Une notion encore floue** :  
-- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :  
-- **Part du travail assistée par l'IA** (estimation en %) :  
-- **Trois éléments de code écrits à la main qu'une bibliothèque pourrait fournir (pour la séance 5\)** : 1\. 2\. 3\.  
-- **Question à poser en début de séance 5** :
+- **Une notion maintenant claire** : Le fonctionnement de l'architecture MVC : le modèle gère les données et les règles métier, le contrôleur traite les requêtes et fait le lien avec le modèle et la vue, tandis que la vue s'occupe de l'affichage.
+
+- **Une notion encore floue** : La gestion des routes et le fonctionnement interne d'un routeur, notamment la correspondance entre une URL, une méthode HTTP et une action du contrôleur.
+
+- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) : À identifier après relecture de mon code. Je dois notamment vérifier que je comprends entièrement le fonctionnement de `spl_autoload_register()` dans `app/autoload.php`.
+
+- **Part du travail assistée par l'IA** (estimation en %) : Environ 60 %. L'IA m'a accompagnée dans la compréhension de l'architecture, la rédaction de certaines parties du code, le débogage et les tests. J'ai également écrit, adapté et vérifié du code moi-même.
+
+- **Trois éléments de code écrits à la main qu'une bibliothèque pourrait fournir (pour la séance 5)** :
+  1. Le système de routage des URL et des méthodes HTTP.
+  2. Le chargement automatique des classes (autoloader).
+  3. La validation des données des formulaires.
+
+- **Question à poser en début de séance 5** : Comment utiliser un framework PHP pour remplacer ou simplifier les fonctionnalités que nous avons développées manuellement dans notre architecture MVC ?
 
 ### Niveau perçu après la séance
 
